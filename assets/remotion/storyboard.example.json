@@ -1,0 +1,10 @@
+{
+  "_comment": "Storyboard example: pick recipe slugs from references/shot-library.md. Durations are frames at 30fps. This is what the Storyboard composition consumes.",
+  "shots": [
+    { "recipe": "brand-frame-snap", "durationInFrames": 45, "props": { "label": "YOUR PRODUCT" } },
+    { "recipe": "assemble-then-type-flyin", "durationInFrames": 60, "props": { "text": "MOTION", "subtitle": "用代码做动效" } },
+    { "recipe": "card-stack", "durationInFrames": 75, "props": { "cards": ["Capture", "Storyboard", "Animate", "Render", "QA", "Ship"] } },
+    { "recipe": "spotlight-sweep", "durationInFrames": 45, "props": { "text": "Ship it", "subtitle": "全程代码生成" } },
+    { "recipe": "fui-hud-moves", "durationInFrames": 60, "props": { "label": "TARGET LOCKED / 目标锁定" } }
+  ]
+}

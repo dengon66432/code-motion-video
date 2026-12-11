@@ -1,0 +1,13 @@
+{
+  "name": "code-motion-video-scripts",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Deterministic render helpers for the code-motion-video skill",
+  "dependencies": {
+    "puppeteer-core": "^23.0.0"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}

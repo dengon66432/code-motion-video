@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+yarn-error.log*
+npm-debug.log*
+package-lock.json.bak
+
+# Render output (segments, composites, stills, frames)
+out/
+stills/
+frames/
+media/
+*.mp4
+*.mov
+*.webm
+*.gif
+
+# Temporary / scratch files
+tmp/
+temp/
+.cache/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
